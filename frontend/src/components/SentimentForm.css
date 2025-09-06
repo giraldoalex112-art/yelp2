@@ -1,0 +1,103 @@
+/* Fondo general de la página */
+body {
+  background-color: #e6f4ea; /* Fondo agradable para toda la vista */
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Contenedor principal */
+.sentiment-container {
+  max-width: 640px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background-color: #f0f4ff; /* Fondo azul pastel suave */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Título */
+.sentiment-title {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Área de texto */
+.sentiment-textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: vertical;
+}
+
+/* Botones */
+.sentiment-buttons {
+  margin-top: 1rem;
+  display: flex;
+  gap: 10px;
+}
+
+.sentiment-button-example {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sentiment-button-example:hover {
+  background-color: #d5d5d5;
+}
+
+.sentiment-button-analyze {
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sentiment-button-analyze:hover {
+  background-color: #1565c0;
+}
+
+/* Mensaje de error */
+.sentiment-error {
+  color: #d32f2f;
+  margin-top: 1rem;
+}
+
+/* Caja de resultados */
+.sentiment-result {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* Advertencia de ajuste manual */
+.sentiment-adjusted-warning {
+  color: #f57c00;
+  font-weight: bold;
+}
+
+/* Grid de puntuaciones */
+.sentiment-score-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 1rem;
+}
+
+/* Etiqueta dominante */
+.sentiment-dominant-label {
+  margin-top: 1rem;
+  font-weight: bold;
+}
